@@ -4,3 +4,5 @@ dist
 .env
 .env.*
 !.env.example
+# 사내 공지 원문 등 외부에 공개하면 안 되는 자료
+/private/
