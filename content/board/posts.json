@@ -1,0 +1,120 @@
+[
+  {
+    "no": 5,
+    "category": "staff",
+    "title": "신규 입사자 온보딩(On-boarding) 프로세스 안내",
+    "date": "2026-12-01",
+    "pinned": true,
+    "body": [
+      "신규 입사자가 빠르게 적응할 수 있도록 아래 절차에 따라 온보딩을 진행합니다. 담당 부서장과 경영지원 담당자는 일정에 맞춰 준비해 주세요.",
+      "[입사 전] 근로계약서 작성 일정 안내, 입사 서류(주민등록등본, 급여 통장 사본, 졸업·경력증명서 등) 접수, 좌석·PC·이메일 계정·명함 준비, 담당 멘토(버디) 지정.",
+      "[입사 1일차] 회사 소개와 조직도 안내, 근로계약서·보안 서약서 작성, 사무실·창고 안전 교육, 그룹웨어·메신저 계정 발급, 팀원 인사.",
+      "[1주차] 부서별 업무 OJT, 주요 취급 제품(네오디뮴·페라이트·SmCo 자석, 정밀 고무) 기초 교육, 주요 고객사와 중국 현지 협력 공장 현황 공유, 4대 보험 취득 신고.",
+      "[1개월] 견적 작성·샘플 의뢰·발주·출고 등 실무를 멘토와 함께 단독 수행 연습, 멘토와 주 1회 면담, 1개월 차 적응 면담(부서장).",
+      "[3개월] 수습 기간 평가와 피드백 면담, 정식 업무 배정.",
+      "온보딩 중 불편한 점이나 궁금한 점은 언제든 멘토 또는 경영지원 담당자에게 문의해 주세요."
+    ]
+  },
+  {
+    "no": 4,
+    "category": "docs",
+    "title": {
+      "ko": "자석 샘플 의뢰서 양식",
+      "en": "Magnet sample request form",
+      "zh": "磁铁样品申请表"
+    },
+    "date": "2026-12-01",
+    "body": {
+      "ko": [
+        "자석 샘플을 의뢰하실 때 아래 양식을 작성해 견적 문의 또는 이메일로 보내주세요.",
+        "재질·형상·도금·착자 방향은 엑셀에서 목록으로 고를 수 있고, 두 번째 시트 '사양 작성 가이드'에 등급과 옵션 선택 기준을 정리해 두었습니다.",
+        "도면(2D/3D)이 있으면 함께 보내주시면 더 정확하고 빠르게 검토해 드립니다."
+      ],
+      "en": [
+        "Please fill in the form below and send it to us through the quote inquiry or by email when requesting magnet samples.",
+        "Material, shape, coating, and magnetization direction can be selected from drop-down lists. The second sheet explains grades and options.",
+        "Attaching 2D/3D drawings helps us review your request faster and more accurately."
+      ],
+      "zh": [
+        "申请磁铁样品时，请填写以下表格并通过询价或电子邮件发送给我们。",
+        "材质、形状、镀层、充磁方向可在下拉列表中选择，第二个工作表中整理了牌号与选项的选择标准。",
+        "如有2D/3D图纸，请一并发送，以便我们更快更准确地审核。"
+      ]
+    },
+    "attachments": [
+      {
+        "file": "magnet-sample-request-form.xlsx",
+        "label": { "ko": "자석 샘플 의뢰서 (Excel)", "en": "Magnet sample request form (Excel)", "zh": "磁铁样品申请表 (Excel)" }
+      }
+    ]
+  },
+  {
+    "no": 3,
+    "category": "news",
+    "title": {
+      "ko": "창립 12주년 기념 연말 행사 소식",
+      "en": "Year-end event celebrating our 12th anniversary",
+      "zh": "公司成立12周年年末活动"
+    },
+    "date": "2026-12-01",
+    "body": {
+      "ko": [
+        "앱솔루트솔루션이 창립 12주년을 맞아 12월 18일(금) 임직원과 함께하는 연말 행사를 진행합니다.",
+        "2015년 설립 이후 자석과 정밀 고무 부품 공급을 이어올 수 있었던 것은 믿고 함께해 주신 고객사와 협력사 덕분입니다. 진심으로 감사드립니다.",
+        "행사 당일 오후에는 견적 회신이 다소 늦어질 수 있으며, 접수된 문의는 다음 영업일에 순서대로 답변드리겠습니다.",
+        "앞으로도 안정적인 품질과 빠른 납기로 보답하겠습니다."
+      ],
+      "en": [
+        "To celebrate our 12th anniversary, Absolute Solution will hold a year-end event with all employees on Friday, December 18.",
+        "We have been able to supply magnets and precision rubber parts since 2015 thanks to our customers and partners. Thank you sincerely.",
+        "Quote replies may be slightly delayed on the afternoon of the event. Inquiries received will be answered in order on the next business day.",
+        "We will continue to repay your trust with stable quality and fast delivery."
+      ],
+      "zh": [
+        "为庆祝公司成立12周年，Absolute Solution 将于12月18日（周五）举办全体员工年末活动。",
+        "自2015年成立以来，我们能够持续供应磁铁与精密橡胶零部件，全靠客户与合作伙伴的信任与支持，衷心感谢。",
+        "活动当天下午报价回复可能稍有延迟，收到的咨询将于下一个工作日依次回复。",
+        "我们将继续以稳定的品质和快速的交货回报各位。"
+      ]
+    }
+  },
+  {
+    "no": 2,
+    "category": "notice",
+    "title": {
+      "ko": "12월 중국 현지 공장 단축 근무에 따른 샘플 제작·배송 지연 안내",
+      "en": "Sample production and shipping delays due to reduced hours at factories in China in December",
+      "zh": "12月中国工厂缩短工时导致样品制作及配送延迟通知"
+    },
+    "date": "2026-12-01",
+    "pinned": true,
+    "popup": { "start": "2026-12-01", "end": "2026-12-31" },
+    "body": {
+      "ko": [
+        "12월 한 달간 중국 현지 협력 공장이 연말 단축 근무를 운영합니다.",
+        "이에 따라 신규 샘플 제작은 평소보다 1~2주가량 더 걸릴 수 있으며, 해외 배송 일정도 지연될 수 있습니다.",
+        "샘플이 급하신 경우 의뢰서에 희망 납기일을 적어 보내주시면 가능한 일정을 먼저 확인해 드리겠습니다. 고객님의 양해 부탁드립니다."
+      ],
+      "en": [
+        "Our partner factories in China will operate on reduced hours throughout December.",
+        "New sample production may take 1–2 weeks longer than usual, and international shipping may also be delayed.",
+        "If you need samples urgently, please note your desired delivery date on the request form and we will check the earliest possible schedule. Thank you for your understanding."
+      ],
+      "zh": [
+        "12月期间，中国合作工厂将实行年末缩短工时。",
+        "因此新样品制作可能比平时多需1~2周，国际配送也可能延迟。",
+        "如急需样品，请在申请表中填写希望交期，我们将优先确认可行日程。敬请谅解。"
+      ]
+    }
+  },
+  {
+    "no": 1,
+    "category": "news",
+    "title": "충남 현대 2차 벤더사 페라이트 자석 신규 공급",
+    "date": "2026-11-20",
+    "body": [
+      "충남 지역 현대자동차 2차 벤더사에 페라이트 자석 신규 공급을 시작했습니다.",
+      "앞으로도 안정적인 품질과 납기로 협력사와 함께하겠습니다."
+    ]
+  }
+]

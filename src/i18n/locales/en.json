@@ -1,0 +1,191 @@
+{
+  "nav": {
+    "about": "Company",
+    "products": "Products",
+    "tech": "Technical",
+    "quality": "Quality",
+    "board": "News",
+    "support": "Support",
+    "quoteRequest": "Get a quote",
+    "menu": "Menu"
+  },
+  "menu": {
+    "overview": "Overview",
+    "strengths": "Strengths",
+    "historyRefs": "History · References",
+    "location": "Location",
+    "qc": "Quality control",
+    "process": "Work process",
+    "docs": "Certificates and docs",
+    "quote": "Quote inquiry",
+    "contact": "Contact"
+  },
+  "category": {
+    "neodymium": "Neodymium magnets",
+    "ferrite": "Ferrite magnets",
+    "smco": "SmCo magnets",
+    "rubber": "Precision rubber",
+    "custom": "Custom parts"
+  },
+  "landing": {
+    "language": "Choose language",
+    "loading": "Loading",
+    "skip": "Skip to homepage",
+    "replay": "Watch the film again",
+    "scene2": "One small magnet",
+    "scene3": "starts to move",
+    "scene4": "changes its shape",
+    "scene5": "and reaches space"
+  },
+  "home": {
+    "heroEyebrow": "From a tiny magnet to the universe",
+    "heroDesc": "A small magnet moves the world. Absolute Solution, your partner for industrial magnets and precision rubber parts.",
+    "heroProducts": "View products",
+    "heroQuote": "Get a quote",
+    "tileAbout": "Company",
+    "tileQuote": "Technical and quote inquiry",
+    "tileGrades": "Magnet grade guide",
+    "tileDocs": "Downloads",
+    "lineupTitle": "Product lineup",
+    "more": "More +"
+  },
+  "about": {
+    "overviewTitle": "Overview",
+    "strengthsTitle": "Strengths",
+    "locationTitle": "Location"
+  },
+  "quality": {
+    "qcTitle": "Quality control",
+    "processTitle": "Work process",
+    "docsTitle": "Certificates and docs"
+  },
+  "product": {
+    "features": "Features",
+    "uses": "Applications",
+    "specsTitle": "Key specifications",
+    "gradeTable": "Magnetic properties by grade",
+    "gradePending": "The grade property table is being prepared. Request test reports for the grades you need through a quote inquiry.",
+    "gradeGuide": "How to read grades",
+    "photoPreparing": "Photo coming soon",
+    "inquiry": "Request a quote for this product"
+  },
+  "tech": {
+    "basics": "Magnet basics",
+    "grades": "Grade selection guide",
+    "coating": "Coating · Magnetization",
+    "koreanOnly": "This page is available in Korean only.",
+    "ctaText": "Tell us your operating environment and required force, and we'll suggest the right material and grade.",
+    "ctaQuote": "Request a quote",
+    "ctaForm": "Get the sample request form"
+  },
+  "search": {
+    "title": "Search",
+    "label": "Search",
+    "placeholder": "Search products, grades, notices",
+    "count": "{n} results for '{q}'",
+    "empty": "No results. Try a different word.",
+    "type": {
+      "product": "Product",
+      "tech": "Technical",
+      "board": "News"
+    }
+  },
+  "support": {
+    "desc": "Leave your bulk purchase or custom spec inquiry and we'll contact you within 24 hours.",
+    "email": "Email",
+    "phone": "Phone",
+    "hours": "Hours",
+    "hoursValue": "Weekdays"
+  },
+  "form": {
+    "name": "Name",
+    "company": "Company",
+    "email": "Email",
+    "phone": "Phone",
+    "product": "Product",
+    "message": "Message",
+    "messagePlaceholder": "Item, specs, quantity, delivery date, etc. You can send drawings by replying to our email.",
+    "consentDetail": "Collected: name, company, email, phone / Purpose: quotation and business inquiries / Retention: 3 years after the inquiry is closed",
+    "viewPolicy": "View privacy policy",
+    "consent": "I agree to the collection and use of personal information.",
+    "submit": "Send quote request",
+    "sending": "Sending...",
+    "successTitle": "Your quote request has been received",
+    "successDesc": "We'll contact you within 24 hours.",
+    "again": "New request",
+    "error": "Couldn't send your request. Try again later or email us:",
+    "notConfigured": "The quote form isn't set up yet. Please contact us by email."
+  },
+  "board": {
+    "all": "All",
+    "total": "{n} posts",
+    "no": "No.",
+    "category": "Category",
+    "subject": "Title",
+    "date": "Date",
+    "pinned": "Pinned",
+    "attachments": "Attachments",
+    "links": "Related links",
+    "download": "Download",
+    "fileMissing": "File coming soon",
+    "newer": "Next",
+    "older": "Previous",
+    "none": "No post",
+    "list": "List",
+    "empty": "No posts yet.",
+    "notFound": "Post not found.",
+    "cat": {
+      "notice": "Notices",
+      "news": "Company news",
+      "docs": "Downloads",
+      "staff": "Staff notices"
+    }
+  },
+  "popup": {
+    "label": "Notice",
+    "more": "Read more",
+    "today": "Hide for today",
+    "forever": "Don't show again",
+    "close": "Close"
+  },
+  "staff": {
+    "lockedTitle": "This board is for employees only",
+    "lockedDesc": "Enter your employee ID to view staff notices.",
+    "notConfigured": "Access to staff notices isn't set up yet. Please contact the administrator.",
+    "enter": "Enter employee ID",
+    "dialogTitle": "Employee ID",
+    "dialogDesc": "Enter your employee ID to view staff notices.",
+    "label": "Employee ID",
+    "submit": "OK",
+    "cancel": "Cancel",
+    "required": "Enter your employee ID.",
+    "wrong": "That employee ID isn't valid."
+  },
+  "legal": {
+    "effective": "Effective date",
+    "koreanOnly": "This document is provided in Korean, and the Korean text prevails."
+  },
+  "credits": {
+    "title": "Image credits",
+    "desc": "Some photos on this site are used under the authors and licenses below.",
+    "image": "Image",
+    "source": "Author · License"
+  },
+  "footer": {
+    "company": "Absolute Solution Co., Ltd.",
+    "ceo": "CEO Seongmin Yoo",
+    "bizNo": "Business reg. no. 262-87-00201",
+    "address": "Ste 2911, 120, Heungdeokjungang-ro, Giheung-gu, Yongin-si, Gyeonggi-do, Rep. of Korea",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "credits": "Image credits"
+  },
+  "common": {
+    "preparing": "This page is being prepared.",
+    "comingSoon": "Coming soon",
+    "notFound": "Page not found.",
+    "goHome": "Go to home",
+    "prev": "Previous",
+    "next": "Next"
+  }
+}

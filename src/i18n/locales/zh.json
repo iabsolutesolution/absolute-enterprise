@@ -1,0 +1,191 @@
+{
+  "nav": {
+    "about": "关于我们",
+    "products": "产品信息",
+    "tech": "技术信息",
+    "quality": "质量·认证",
+    "board": "新闻公告",
+    "support": "客户中心",
+    "quoteRequest": "询价",
+    "menu": "菜单"
+  },
+  "menu": {
+    "overview": "公司概况",
+    "strengths": "核心竞争力",
+    "historyRefs": "发展历程 · 供货业绩",
+    "location": "公司位置",
+    "qc": "质量管理",
+    "process": "工作流程",
+    "docs": "认证·技术资料",
+    "quote": "询价",
+    "contact": "联系方式"
+  },
+  "category": {
+    "neodymium": "钕铁硼磁铁",
+    "ferrite": "铁氧体磁铁",
+    "smco": "钐钴磁铁",
+    "rubber": "精密橡胶",
+    "custom": "定制加工"
+  },
+  "landing": {
+    "language": "选择语言",
+    "loading": "加载中",
+    "skip": "直接进入官网",
+    "replay": "重看影片",
+    "scene2": "一块小小的磁铁",
+    "scene3": "一旦开始行动",
+    "scene4": "便会改变形态",
+    "scene5": "直至抵达宇宙"
+  },
+  "home": {
+    "heroEyebrow": "From a tiny magnet to the universe",
+    "heroDesc": "一块小磁铁，驱动整个世界。Absolute Solution，工业磁铁与精密橡胶零部件的合作伙伴。",
+    "heroProducts": "查看产品",
+    "heroQuote": "询价",
+    "tileAbout": "关于我们",
+    "tileQuote": "技术·询价咨询",
+    "tileGrades": "磁铁牌号指南",
+    "tileDocs": "资料室",
+    "lineupTitle": "产品系列",
+    "more": "更多 +"
+  },
+  "about": {
+    "overviewTitle": "公司概况",
+    "strengthsTitle": "核心竞争力",
+    "locationTitle": "公司位置"
+  },
+  "quality": {
+    "qcTitle": "质量管理",
+    "processTitle": "工作流程",
+    "docsTitle": "认证·技术资料"
+  },
+  "product": {
+    "features": "特点",
+    "uses": "用途",
+    "specsTitle": "主要规格",
+    "gradeTable": "各牌号磁性能",
+    "gradePending": "牌号性能表准备中。如需特定牌号的检测报告，请通过询价申请。",
+    "gradeGuide": "查看牌号说明",
+    "photoPreparing": "产品图片准备中",
+    "inquiry": "询价此产品"
+  },
+  "tech": {
+    "basics": "磁铁基础",
+    "grades": "牌号选择指南",
+    "coating": "表面处理 · 充磁方向",
+    "koreanOnly": "本页面仅提供韩语版本。",
+    "ctaText": "请告知使用环境与所需磁力，我们将推荐合适的材质与牌号。",
+    "ctaQuote": "产品询价",
+    "ctaForm": "下载样品申请表"
+  },
+  "search": {
+    "title": "搜索",
+    "label": "搜索",
+    "placeholder": "搜索产品、牌号、公告",
+    "count": "'{q}' 搜索结果 {n} 条",
+    "empty": "没有搜索结果，请尝试其他关键词。",
+    "type": {
+      "product": "产品",
+      "tech": "技术信息",
+      "board": "新闻公告"
+    }
+  },
+  "support": {
+    "desc": "请留下批量购买及定制规格咨询，负责人将在24小时内联系您。",
+    "email": "电子邮件",
+    "phone": "电话",
+    "hours": "工作时间",
+    "hoursValue": "工作日"
+  },
+  "form": {
+    "name": "姓名 / 负责人",
+    "company": "公司名称",
+    "email": "电子邮件",
+    "phone": "联系电话",
+    "product": "咨询产品",
+    "message": "需求内容",
+    "messagePlaceholder": "请填写品名、规格、数量、交期等。如有图纸，可回复我们的邮件发送。",
+    "consentDetail": "收集项目：姓名、公司名称、电子邮件、联系电话 / 目的：报价咨询及业务洽谈 / 保留期限：咨询处理完成后3年",
+    "viewPolicy": "查看隐私政策",
+    "consent": "同意收集及使用个人信息。",
+    "submit": "发送询价",
+    "sending": "发送中...",
+    "successTitle": "询价已提交",
+    "successDesc": "负责人将在24小时内与您联系。",
+    "again": "新建询价",
+    "error": "发送失败。请稍后重试或通过电子邮件联系：",
+    "notConfigured": "询价功能尚未设置。请通过电子邮件联系。"
+  },
+  "board": {
+    "all": "全部",
+    "total": "共 {n} 条",
+    "no": "编号",
+    "category": "分类",
+    "subject": "标题",
+    "date": "日期",
+    "pinned": "置顶",
+    "attachments": "附件",
+    "links": "相关链接",
+    "download": "下载",
+    "fileMissing": "文件准备中",
+    "newer": "下一篇",
+    "older": "上一篇",
+    "none": "没有文章",
+    "list": "列表",
+    "empty": "暂无内容。",
+    "notFound": "找不到文章。",
+    "cat": {
+      "notice": "公告",
+      "news": "公司新闻",
+      "docs": "资料室",
+      "staff": "内部公告"
+    }
+  },
+  "popup": {
+    "label": "公告",
+    "more": "查看详情",
+    "today": "今日不再显示",
+    "forever": "不再显示",
+    "close": "关闭"
+  },
+  "staff": {
+    "lockedTitle": "员工专用公告栏",
+    "lockedDesc": "输入工号后才能查看内部公告。",
+    "notConfigured": "内部公告查看功能尚未设置，请联系管理员。",
+    "enter": "输入工号",
+    "dialogTitle": "工号确认",
+    "dialogDesc": "请输入工号以查看内部公告。",
+    "label": "工号",
+    "submit": "确认",
+    "cancel": "取消",
+    "required": "请输入工号。",
+    "wrong": "工号不正确。"
+  },
+  "legal": {
+    "effective": "施行日期",
+    "koreanOnly": "本文件以韩语原文为准。"
+  },
+  "credits": {
+    "title": "图片来源",
+    "desc": "本网站部分图片依据以下作者及许可协议使用。",
+    "image": "图片",
+    "source": "作者 · 许可协议"
+  },
+  "footer": {
+    "company": "Absolute Solution Co., Ltd.",
+    "ceo": "代表 Seongmin Yoo",
+    "bizNo": "营业执照号 262-87-00201",
+    "address": "韩国京畿道龙仁市器兴区兴德中央路120, 2911号",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "credits": "图片来源"
+  },
+  "common": {
+    "preparing": "页面准备中。",
+    "comingSoon": "准备中",
+    "notFound": "找不到页面。",
+    "goHome": "返回首页",
+    "prev": "上一张",
+    "next": "下一张"
+  }
+}

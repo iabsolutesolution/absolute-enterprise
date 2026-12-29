@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="앱솔루트솔루션 - 산업용 자석 및 정밀 고무 부품 B2B 공급·견적 전문 기업" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <title>Absolute Solution | Industrial Magnets & Rubber Components</title>
+    <!-- 첫 방문이면 랜딩이 준비될 때까지 메인 화면이 먼저 번쩍이지 않게 가린다 (기록 이름은 useLanding.js와 같아야 함) -->
+    <style>
+      .landing-pending body { background: #070d1d linear-gradient(#22315c, #8c6f7d 46%, #2a3050) fixed; }
+      .landing-pending #app { visibility: hidden; }
+    </style>
+    <script>
+      try {
+        if (location.pathname === '/' && !localStorage.getItem('as-landing-seen')) {
+          document.documentElement.classList.add('landing-pending')
+          setTimeout(function () { document.documentElement.classList.remove('landing-pending') }, 8000)
+        }
+      } catch (e) { /* 저장소를 못 쓰면 랜딩 없이 메인을 보여준다 */ }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

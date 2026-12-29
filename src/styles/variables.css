@@ -1,0 +1,21 @@
+:root {
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-cta: #f97316;
+  --color-cta-dark: #ea580c;
+  --color-support: #f59e0b;
+  --color-band: #fdf0e8;
+
+  --color-text: #1f2937;
+  --color-text-sub: #64748b;
+  --color-border: #e5e7eb;
+  --color-bg: #ffffff;
+  --color-bg-soft: #f5f6f8;
+  --color-footer: #334155;
+  --color-navy: #0b1730;
+  --color-navy-2: #1e3a8a;
+
+  --font-main: 'Pretendard', 'Noto Sans KR', 'Noto Sans SC', sans-serif;
+  --container: 1200px;
+  --header-height: 120px;
+}

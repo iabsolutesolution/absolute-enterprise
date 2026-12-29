@@ -1,0 +1,191 @@
+{
+  "nav": {
+    "about": "회사소개",
+    "products": "제품정보",
+    "tech": "기술정보",
+    "quality": "품질·인증",
+    "board": "소식",
+    "support": "고객센터",
+    "quoteRequest": "견적 문의",
+    "menu": "메뉴"
+  },
+  "menu": {
+    "overview": "기업개요",
+    "strengths": "핵심 경쟁력",
+    "historyRefs": "연혁 · 납품실적",
+    "location": "오시는 길",
+    "qc": "품질관리",
+    "process": "업무 프로세스",
+    "docs": "인증·기술자료",
+    "quote": "견적 문의",
+    "contact": "연락처"
+  },
+  "category": {
+    "neodymium": "네오디뮴 자석",
+    "ferrite": "페라이트 자석",
+    "smco": "SmCo 자석",
+    "rubber": "정밀 고무",
+    "custom": "맞춤 제작"
+  },
+  "landing": {
+    "language": "언어 선택",
+    "loading": "불러오는 중",
+    "skip": "홈페이지 바로가기",
+    "replay": "영상 다시 보기",
+    "scene2": "작은 자석 하나가",
+    "scene3": "움직이기 시작하면",
+    "scene4": "모습을 바꾸고",
+    "scene5": "우주까지 갑니다"
+  },
+  "home": {
+    "heroEyebrow": "From a tiny magnet to the universe",
+    "heroDesc": "작은 자석 하나가 세상을 움직입니다. 산업용 자석과 정밀 고무 부품을 공급하는 파트너, 앱솔루트솔루션.",
+    "heroProducts": "제품 보기",
+    "heroQuote": "견적 문의",
+    "tileAbout": "회사소개",
+    "tileQuote": "기술·견적 문의",
+    "tileGrades": "자석 등급 가이드",
+    "tileDocs": "자료실",
+    "lineupTitle": "제품 라인업",
+    "more": "더보기 +"
+  },
+  "about": {
+    "overviewTitle": "기업개요",
+    "strengthsTitle": "핵심 경쟁력",
+    "locationTitle": "오시는 길"
+  },
+  "quality": {
+    "qcTitle": "품질관리",
+    "processTitle": "업무 프로세스",
+    "docsTitle": "인증·기술자료"
+  },
+  "product": {
+    "features": "특징",
+    "uses": "용도",
+    "specsTitle": "주요 사양",
+    "gradeTable": "등급별 자기 특성",
+    "gradePending": "등급별 특성표는 준비 중입니다. 필요한 등급의 성적서는 견적 문의로 요청해 주세요.",
+    "gradeGuide": "등급 읽는 법 보기",
+    "photoPreparing": "제품 사진 준비 중",
+    "inquiry": "이 제품 견적 문의"
+  },
+  "tech": {
+    "basics": "자석 기초",
+    "grades": "등급 선택 가이드",
+    "coating": "표면처리 · 착자 방향",
+    "koreanOnly": "이 페이지는 한국어로만 제공됩니다.",
+    "ctaText": "사용 환경과 필요한 자력을 알려주시면 알맞은 재질과 등급을 제안해 드립니다.",
+    "ctaQuote": "제품 견적 문의",
+    "ctaForm": "샘플 의뢰서 받기"
+  },
+  "search": {
+    "title": "검색",
+    "label": "검색",
+    "placeholder": "제품, 등급, 공지 검색",
+    "count": "'{q}' 검색 결과 {n}건",
+    "empty": "검색 결과가 없습니다. 다른 단어로 찾아보세요.",
+    "type": {
+      "product": "제품",
+      "tech": "기술정보",
+      "board": "소식"
+    }
+  },
+  "support": {
+    "desc": "대량 구매 및 커스텀 사양 문의를 남겨주시면 담당자가 24시간 이내에 연락드립니다.",
+    "email": "이메일",
+    "phone": "대표번호",
+    "hours": "운영시간",
+    "hoursValue": "평일"
+  },
+  "form": {
+    "name": "성함 / 담당자명",
+    "company": "회사명",
+    "email": "이메일",
+    "phone": "연락처",
+    "product": "문의 제품",
+    "message": "요청 사항",
+    "messagePlaceholder": "품명·규격·수량·납기 등을 적어주세요. 도면이 있으면 회신 메일로 보내주셔도 됩니다.",
+    "consentDetail": "수집 항목: 성명, 회사명, 이메일, 연락처 / 목적: 견적 상담 및 사업 문의 응대 / 보유 기간: 문의 처리 완료 후 3년",
+    "viewPolicy": "개인정보처리방침 보기",
+    "consent": "개인정보 수집 및 이용에 동의합니다.",
+    "submit": "견적 요청 보내기",
+    "sending": "전송 중...",
+    "successTitle": "견적 요청이 접수되었습니다",
+    "successDesc": "담당자가 확인 후 24시간 이내에 연락드리겠습니다.",
+    "again": "새 요청 작성",
+    "error": "전송에 실패했습니다. 잠시 후 다시 시도하시거나 이메일로 문의해 주세요:",
+    "notConfigured": "견적 요청 기능이 아직 설정되지 않았습니다. 이메일로 문의해 주세요."
+  },
+  "board": {
+    "all": "전체",
+    "total": "총 {n}건",
+    "no": "번호",
+    "category": "분류",
+    "subject": "제목",
+    "date": "날짜",
+    "pinned": "고정",
+    "attachments": "첨부 파일",
+    "links": "관련 링크",
+    "download": "다운로드",
+    "fileMissing": "파일 준비 중",
+    "newer": "다음 글",
+    "older": "이전 글",
+    "none": "글이 없습니다",
+    "list": "목록",
+    "empty": "등록된 글이 없습니다.",
+    "notFound": "글을 찾을 수 없습니다.",
+    "cat": {
+      "notice": "공지사항",
+      "news": "회사 소식",
+      "docs": "자료실",
+      "staff": "사내 공지"
+    }
+  },
+  "popup": {
+    "label": "공지",
+    "more": "자세히 보기",
+    "today": "오늘만 보지 않기",
+    "forever": "앞으로도 보지 않기",
+    "close": "닫기"
+  },
+  "staff": {
+    "lockedTitle": "임직원 전용 게시판입니다",
+    "lockedDesc": "사내 공지는 사번을 입력해야 볼 수 있습니다.",
+    "notConfigured": "사내 공지 열람 설정이 아직 되어 있지 않습니다. 경영지원 담당자에게 문의해 주세요.",
+    "enter": "사번 입력",
+    "dialogTitle": "사번 확인",
+    "dialogDesc": "사내 공지를 보려면 사번을 입력해 주세요.",
+    "label": "사번",
+    "submit": "확인",
+    "cancel": "취소",
+    "required": "사번을 입력해 주세요.",
+    "wrong": "사번이 올바르지 않습니다."
+  },
+  "legal": {
+    "effective": "시행일",
+    "koreanOnly": "이 문서는 한국어 원문이 기준입니다."
+  },
+  "credits": {
+    "title": "이미지 출처",
+    "desc": "이 사이트의 일부 사진은 아래 저작자와 라이선스에 따라 사용합니다.",
+    "image": "이미지",
+    "source": "저작자 · 라이선스"
+  },
+  "footer": {
+    "company": "(주)앱솔루트솔루션",
+    "ceo": "대표 유성민",
+    "bizNo": "사업자등록번호 262-87-00201",
+    "address": "경기 용인시 기흥구 흥덕중앙로 120, 2911호 (영덕동, 유타워)",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "credits": "이미지 출처"
+  },
+  "common": {
+    "preparing": "준비 중인 페이지입니다.",
+    "comingSoon": "준비 중",
+    "notFound": "페이지를 찾을 수 없습니다.",
+    "goHome": "메인으로",
+    "prev": "이전",
+    "next": "다음"
+  }
+}
